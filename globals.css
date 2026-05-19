@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 214 100% 98%;
+  --foreground: 222 47% 11%;
+  --card: 0 0% 100%;
+  --card-foreground: 222 47% 11%;
+  --muted: 214 42% 94%;
+  --muted-foreground: 218 16% 42%;
+  --primary: 212 100% 50%;
+  --primary-foreground: 0 0% 100%;
+  --border: 214 32% 88%;
+  --input: 214 32% 88%;
+  --ring: 212 100% 50%;
+}
+
+.dark {
+  --background: 224 45% 8%;
+  --foreground: 214 40% 96%;
+  --card: 224 42% 12%;
+  --card-foreground: 214 40% 96%;
+  --muted: 223 34% 17%;
+  --muted-foreground: 218 20% 70%;
+  --primary: 210 100% 62%;
+  --primary-foreground: 222 47% 11%;
+  --border: 221 28% 22%;
+  --input: 221 28% 22%;
+  --ring: 210 100% 62%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(22, 119, 255, 0.18), transparent 34rem),
+    radial-gradient(circle at 80% 10%, rgba(25, 190, 255, 0.13), transparent 30rem),
+    hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+.glass {
+  background: color-mix(in oklab, hsl(var(--card)) 78%, transparent);
+  backdrop-filter: blur(22px);
+  border: 1px solid color-mix(in oklab, hsl(var(--border)) 82%, transparent);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
